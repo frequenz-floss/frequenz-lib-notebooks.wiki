@@ -10,7 +10,7 @@ The first project within this repository, the **Solar Maintenance App**, is desi
 * Forecasting: Using models to predict solar energy production.
 * Visualisation: Generating clear and informative plots to analyse data.
 
-(Details about the Solar Maintenance App are available in the dedicated Solar Maintenance App Wiki Page.)
+(Details about the Solar Maintenance App are available in the dedicated [Solar Maintenance App Wiki Page](https://github.com/frequenz-floss/frequenz-lib-notebooks/wiki/Solar-Maintenance-App).)
 
 ## Notification service
 This module provides a notification service for sending alert notifications. The service supports one-off and periodic email notifications with configurable settings. Features include attachment handling, retry mechanisms for failed attempts, and a scheduler for interval-based alerts.
