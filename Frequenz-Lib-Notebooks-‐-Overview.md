@@ -41,6 +41,7 @@ frequenz/
 * Shared Components:
     * `config.py`: Manages configuration for microgrids.
     * `notification_service.py`: Supports sending one-off and periodic notifications with attachments, retries, and scheduling.
+* `examples/`: This directory is at the top level and contains example notebooks.
 
 
 
