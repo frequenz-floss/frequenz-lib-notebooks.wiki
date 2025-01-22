@@ -17,6 +17,12 @@ This module provides a notification service for sending alert notifications. The
 
 (More details can be found in the [dedicated page](https://github.com/frequenz-floss/frequenz-lib-notebooks/wiki/Notification-Service))
 
+## Microgrid Configuration
+
+The Microgrid Configuration Module provides a structured framework for configuring microgrids, including metadata, component specifications, and asset details. It aims to serve as a critical building block for applications, enabling consistent and reusable configuration management across workflows.
+
+(More details can be found in the [dedicated page](https://github.com/frequenz-floss/frequenz-lib-notebooks/wiki/Microgrid-Configuration))
+
 
 # Repository Structure
 Below is the high-level folder structure of the repository:
