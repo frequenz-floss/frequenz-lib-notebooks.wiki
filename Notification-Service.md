@@ -11,6 +11,16 @@ The Notification Service module provides a flexible and robust way to send alert
 * **Customizable Configuration**: Use dedicated dataclasses for flexible setup (e.g., `EmailConfig` and `SchedulerConfig`).
 * **Ease of Use**: Create notification instances with minimal setup and start sending alerts instantly.
 
+## Notification Utilities
+The `notification-utils.py` module provides a set of utility functions to support testing, validating, and previewing email notifications. It is primarily intended for use in interactive tools like notebooks or Streamlit apps, where users need to configure or debug email-based alerts in real time.
+
+Key functionalities include:
+- Sending Test Emails: Automatically generate and send a sample email using a given `EmailConfig`, helping verify SMTP configuration.
+- Validating Configurations: Check the completeness of an `EmailConfig` and optionally test SMTP connectivity or validate attachment paths.
+- Email Preview Generation: Wraps HTML email bodies with styling and attachment info for easy previewing in browsers or notebook cells.
+
+These utilities are especially useful during development and debugging of notification features, ensuring smooth setup and quick feedback on email configurations.
+
 # Usage
 
 ## 1. Configuration
