@@ -17,6 +17,18 @@ This module provides a notification service for sending alert notifications. The
 
 (More details can be found in the [dedicated page](https://github.com/frequenz-floss/frequenz-lib-notebooks/wiki/Notification-Service))
 
+## Alert Email Generation
+The `alerts/alert_email.py` module provides functionality for generating rich HTML email alerts from tabular alert data. It includes logic for formatting alert summaries, displaying alert tables with severity-based styling, embedding links to manage alert preferences, and even exporting alert visualisations.
+
+**Key features:**
+- Summary and table views of alert data.
+- Various filtering and sorting options.
+- Color-coded HTML output for easy reading.
+- Interactive `Plotly` charts for state transitions and alert breakdowns.
+- Export support for charts (e.g., PNG, HTML, PDF).
+
+(More details can be found in the [dedicated page](https://github.com/frequenz-floss/frequenz-lib-notebooks/wiki/Alert-Email-Module))
+
 ## Microgrid Configuration
 
 The Microgrid Configuration Module provides a structured framework for configuring microgrids, including metadata, component specifications, and asset details. It aims to serve as a critical building block for applications, enabling consistent and reusable configuration management across workflows.
@@ -35,18 +47,20 @@ frequenz/
     └── notebooks/
         ├── config.py
         ├── notification_service.py
-        ├── weather/
-        │   └── weather_api.py
+        ├── notification_utils.py
+        ├── alerts/
+        │   └── alert_email.py
         └── solar/
             └── maintenance/
                 ├── (Solar Maintenance Modules...)
 ```
-**Key Directories:**
+**Main Directories:**
 * `frequenz/datasci`: General-purpose data science utilities, such as weather_api.py.
 * `frequenz/lib/notebooks`: Project-specific workflows and utilities.
 * Shared Components:
     * `config.py`: Manages configuration for microgrids.
     * `notification_service.py`: Supports sending one-off and periodic notifications with attachments, retries, and scheduling.
+    * `notification_utils.py`: Provides a set of utility functions to support testing, validating, and previewing email notifications.
 * `examples/`: This directory is at the top level and contains example notebooks.
 
 
