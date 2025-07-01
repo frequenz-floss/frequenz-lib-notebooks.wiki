@@ -1,6 +1,6 @@
 The Microgrid Configuration Module provides a structured framework for configuring microgrids, including metadata, component specifications, and asset details. It aims to serve as a critical building block for applications, enabling consistent and reusable configuration management across workflows.
 
-The microgrid configuration module can be found in `frequenz/lib/notebooks/config.py`.
+The microgrid configuration module can be found in `frequenz/data/microgrid/`.
 
 # Purpose and Intended Usage
 This module is designed to:
