@@ -35,11 +35,18 @@ The Microgrid Configuration Module provides a structured framework for configuri
 
 (More details can be found in the [dedicated page](https://github.com/frequenz-floss/frequenz-lib-notebooks/wiki/Microgrid-Configuration))
 
+## Reporting
+
+[To be added]
 
 # Repository Structure
 Below is the high-level folder structure of the repository:
 ```
 frequenz/
+├── data/
+│   └── microgrid/
+│       ├── component_data.py
+│       └── config.py
 ├── datasci/
 │   └── weather/
 │       └── weather_api.py
@@ -50,18 +57,17 @@ frequenz/
         ├── notification_utils.py
         ├── alerts/
         │   └── alert_email.py
+        ├── reporting/
+        │   └──  (Reporting Modules...)
         └── solar/
             └── maintenance/
-                ├── (Solar Maintenance Modules...)
+                └── (Solar Maintenance Modules...)
 ```
 **Main Directories:**
+* `frequenz/data/microgrid`: Manages configuration for microgrids.
 * `frequenz/datasci`: General-purpose data science utilities, such as weather_api.py.
 * `frequenz/lib/notebooks`: Project-specific workflows and utilities.
-* Shared Components:
-    * `config.py`: Manages configuration for microgrids.
-    * `notification_service.py`: Supports sending one-off and periodic notifications with attachments, retries, and scheduling.
-    * `notification_utils.py`: Provides a set of utility functions to support testing, validating, and previewing email notifications.
+    * Shared Components:
+        * `notification_service.py`: Supports sending one-off and periodic notifications with attachments, retries, and scheduling.
+        * `notification_utils.py`: Provides a set of utility functions to support testing, validating, and previewing email notifications.
 * `examples/`: This directory is at the top level and contains example notebooks.
-
-
-
